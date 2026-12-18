@@ -80,6 +80,7 @@
     "hero.title": "Шахматный движок, который живёт на твоей доске.",
     "hero.lead": "Knight встраивает приватный движок Stockfish прямо в Chess.com — живая оценка, подсказки лучших ходов и дебютная теория, всё считается на твоём компьютере.",
     "hero.install": "Установить Knight", "hero.source": "Открыть на GitHub",
+    "hero.demo": "Попробовать демо",
     "meta.local": "100% локально", "meta.open": "Открытый код · MIT",
 
     "strip.engine": "Stockfish на WebAssembly", "strip.offline": "Работает офлайн",
