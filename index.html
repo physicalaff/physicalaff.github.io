@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Knight Chess Helper — post-game study with Stockfish</title>
-  <meta name="description" content="Free, open-source Chromium extension for reviewing finished Chess.com games and practicing against bots with local Stockfish. Try the study demo without installing." />
+  <meta name="description" content="Paste a finished chess game, find up to three turning points with local Stockfish and save a position card. No install or account. Free open-source Chromium extension also available." />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Knight Chess Helper — post-game study with Stockfish" />
-  <meta property="og:description" content="Review finished chess games and practice against bots with local Stockfish. Try one position in the free interactive demo, no installation needed." />
-  <meta property="og:image" content="./og-image.png" />
+  <meta property="og:description" content="Find the turning points in a completed game with local Stockfish. Paste a PGN, compare evaluations and save a position card for free." />
+  <meta property="og:image" content="https://physicalaff.github.io/review/sample-card.png" />
   <meta property="og:url" content="https://physicalaff.github.io/" />
   <link rel="canonical" href="https://physicalaff.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -68,18 +68,16 @@
           <span data-i18n="hero.pill">Local Stockfish for Chess.com</span>
           <span class="pill__arrow" aria-hidden="true">→</span>
         </a>
-        <h1 class="hero__title" data-i18n="hero.title">A chess engine that lives on your board.</h1>
-        <p class="hero__lead" data-i18n="hero.lead">
-          Knight puts a private Stockfish engine right inside Chess.com — live evaluation,
-          best-move hints and opening theory, computed entirely on your machine.
-        </p>
+        <h1 class="hero__title" data-i18n="hero.title">Find the turning point in your chess game.</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Paste a finished PGN and compare the positions before and after the biggest swings. No installation needed. The free Chromium extension also supports post-game review and practice against bots.</p>
         <div class="hero__cta">
-          <a class="btn btn--ghost" href="https://knight-chess-study.nativeconch64.chatgpt.site" target="_blank" rel="noopener" data-i18n="hero.demo">Try the demo</a>
-          <a class="btn btn--primary" href="https://github.com/physicalaff/Knight-Chess-Helper/releases" target="_blank" rel="noopener" data-i18n="hero.install">Install Knight</a>
+          <a class="btn btn--primary" href="./review/" data-i18n="hero.review">Review my PGN</a>
+          <a class="btn btn--ghost" href="https://knight-chess-study.nativeconch64.chatgpt.site" target="_blank" rel="noopener" data-i18n="hero.demo">Try one position</a>
+          <a class="btn btn--ghost" href="https://github.com/physicalaff/Knight-Chess-Helper/releases" target="_blank" rel="noopener" data-i18n="hero.install">Install Knight</a>
           <a class="btn btn--ghost" href="https://github.com/physicalaff/Knight-Chess-Helper" target="_blank" rel="noopener" data-i18n="hero.source">View on GitHub</a>
         </div>
         <ul class="hero__meta" aria-label="Key facts">
-          <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M12 3l7 4v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="meta.local">100% local</span></li>
+          <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M12 3l7 4v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="meta.local">On-device engine</span></li>
           <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>Manifest V3</li>
           <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M8 4h8M9 4v6l-4 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-4-8V4"/></svg><span data-i18n="meta.open">Open source · MIT</span></li>
         </ul>
@@ -87,7 +85,7 @@
 
       <figure class="hero__shot">
         <div class="shot__glow" aria-hidden="true"></div>
-        <img class="shot__img" src="./assets/menu-dark.png" alt="Knight panel inside Chess.com showing position strength, auto-play, ELO and best-move hint controls" width="874" height="1771" loading="eager" />
+        <img class="shot__img" src="./review/sample-card.png" alt="Exported study card: after 5… Bxd1, White has a forced mate in two." width="1200" height="840" loading="eager" />
       </figure>
     </section>
 
@@ -99,11 +97,11 @@
       </div>
       <div class="strip__item">
         <svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 12.5l1.5-1.5M2 9c5-4 15-4 20 0"/><path d="M8.5 16l1.5-1.5M5.5 12.8c3.5-2.8 9.5-2.8 13 0"/><circle cx="12" cy="19" r="1.2"/><path d="M3 3l18 18"/></svg>
-        <span data-i18n="strip.offline">Works offline</span>
+        <span data-i18n="strip.offline">Local PGN analysis</span>
       </div>
       <div class="strip__item">
         <svg viewBox="0 0 24 24" class="i" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        <span data-i18n="strip.private">No accounts · no telemetry</span>
+        <span data-i18n="strip.private">Telemetry off by default</span>
       </div>
       <div class="strip__item">
         <svg viewBox="0 0 24 24" class="i" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
@@ -124,11 +122,11 @@
         <article class="card card--lg reveal">
           <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3"/></svg></div>
           <h3 data-i18n="card.local.h">Local &amp; private by design</h3>
-          <p data-i18n="card.local.p">Stockfish runs as a WebAssembly worker on your own hardware. No servers, no accounts, no data ever leaves the browser.</p>
+          <p data-i18n="card.local.p">Stockfish evaluates positions on your device. Optional opening lookups and usage telemetry in the extension are separate from the engine and off by default.</p>
           <ul class="chips" aria-hidden="false">
-            <li data-i18n="chip.noserver">No servers</li>
+            <li data-i18n="chip.noserver">Local engine</li>
             <li data-i18n="chip.noaccount">No accounts</li>
-            <li data-i18n="chip.notelemetry">No telemetry</li>
+            <li data-i18n="chip.notelemetry">Opt-in telemetry</li>
           </ul>
         </article>
 
@@ -160,7 +158,7 @@
         <article class="card reveal">
           <div class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.3-5-1.3-7 0v12c2-1.3 5-1.3 7 0 2-1.3 5-1.3 7 0V6c-2-1.3-5-1.3-7 0z"/><path d="M12 6v12"/></svg></div>
           <h3 data-i18n="card.book.h">Opening book</h3>
-          <p data-i18n="card.book.p">Knight recognizes known lines and names the theory as the game unfolds.</p>
+          <p data-i18n="card.book.p">If enabled, opening lookup sends the current board position to the Lichess Opening Explorer to find the name of the opening.</p>
           <span class="tag" aria-hidden="true">Two Knights Defense</span>
         </article>
 
@@ -236,7 +234,7 @@
       <header class="block__head reveal">
         <p class="eyebrow"><span data-i18n="cmp.kicker">Why local</span></p>
         <h2 class="block__title" data-i18n="cmp.title">Yours, not the cloud's.</h2>
-        <p class="block__intro" data-i18n="cmp.intro">Most “helpers” ship your games to someone’s server. Knight keeps everything on your machine.</p>
+        <p class="block__intro" data-i18n="cmp.intro">Your browser evaluates the moves; a chess engine on a remote server is not involved.</p>
       </header>
       <div class="compare reveal" role="table" aria-label="Knight versus cloud helpers">
         <div class="compare__row compare__head" role="row">
@@ -245,11 +243,11 @@
           <span class="compare__other" role="columnheader" data-i18n="cmp.other">Cloud helpers</span>
         </div>
         <div class="compare__row" role="row"><span data-i18n="cmp.r1">Runs on your device</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
-        <div class="compare__row" role="row"><span data-i18n="cmp.r2">Works fully offline</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
+        <div class="compare__row" role="row"><span data-i18n="cmp.r2">Engine works offline after installation</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
         <div class="compare__row" role="row"><span data-i18n="cmp.r3">No sign-up, no account</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
         <div class="compare__row" role="row"><span data-i18n="cmp.r4">Source you can read</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
-        <div class="compare__row" role="row"><span data-i18n="cmp.r5">Free, with no limits</span><span class="ok" aria-label="yes">✓</span><span class="mid" aria-label="varies">~</span></div>
-        <div class="compare__row" role="row"><span data-i18n="cmp.r6">Your data stays private</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
+        <div class="compare__row" role="row"><span data-i18n="cmp.r5">No subscription</span><span class="ok" aria-label="yes">✓</span><span class="mid" aria-label="varies">~</span></div>
+        <div class="compare__row" role="row"><span data-i18n="cmp.r6">PGN analysis runs locally</span><span class="ok" aria-label="yes">✓</span><span class="no" aria-label="no">✕</span></div>
       </div>
     </section>
 
@@ -264,7 +262,7 @@
             <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="look.t1">Dark or light theme</span></li>
             <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="look.t2">English or Russian interface</span></li>
             <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="look.t3">ELO profile from beginner to club player</span></li>
-            <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="look.t4">Human-like timing controls</span></li>
+            <li><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span data-i18n="look.t4">Bot practice settings</span></li>
           </ul>
         </div>
         <figure class="look__shot reveal">
@@ -316,7 +314,7 @@
         </details>
         <details class="faq__item">
           <summary><span data-i18n="faq.q2">Does it really run locally?</span><span class="faq__plus" aria-hidden="true"></span></summary>
-          <p data-i18n="faq.a2">Completely. Stockfish is compiled to WebAssembly and runs in your browser. After install, analysis works with no connection and nothing is ever sent to a server.</p>
+          <p data-i18n="faq.a2">Stockfish and PGN parsing run locally. In the extension, optional opening lookups send the board position (FEN) to Lichess. Optional telemetry sends a random client ID to Google Apps Script at most once a day after a successful ping. Both features are off by default. The web review page does not upload your PGN.</p>
         </details>
         <details class="faq__item">
           <summary><span data-i18n="faq.q3">Is it allowed on Chess.com?</span><span class="faq__plus" aria-hidden="true"></span></summary>
@@ -343,7 +341,7 @@
         <div class="cta__glow" aria-hidden="true"></div>
         <img class="cta__logo" src="./assets/knight-logo.png" alt="" width="64" height="64" />
         <h2 class="cta__title" data-i18n="cta.title">Bring the engine to your board.</h2>
-        <p class="cta__sub" data-i18n="cta.sub">Free, open source, and entirely local. Install Knight and start studying smarter.</p>
+        <p class="cta__sub" data-i18n="cta.sub">The engine is free and open source. Install Knight to keep studying finished games on Chess.com.</p>
         <div class="cta__buttons">
           <a class="btn btn--primary" href="https://github.com/physicalaff/Knight-Chess-Helper/releases" target="_blank" rel="noopener" data-i18n="cta.install">Install Knight</a>
           <a class="btn btn--ghost" href="https://github.com/physicalaff/Knight-Chess-Helper" target="_blank" rel="noopener" data-i18n="cta.star">Star on GitHub</a>
